@@ -131,6 +131,7 @@ Enjoy.
 
 - [Emily Short's Interactive Storytelling](https://emshort.blog/) - Canonical archive on interactive fiction and storylets.
 - [Game Narrative Resources](https://sashakirlee.com/game-narrative-resources) - Curated, mostly free narrative design resources.
+- [Castlori Continuity Worksheet](https://guide.castlori.com/continuity-worksheet/#blank-record) - A free worksheet for tracking what happened and which characters know about it.
 
 ### Player Psychology and UX
 
