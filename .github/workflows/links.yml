@@ -4,7 +4,7 @@ on:
   repository_dispatch:
   workflow_dispatch:
   schedule:
-    - cron: "00 18 * * *"
+    - cron: "00 18 * * 1"
   pull_request:
     branches: [master, main]
 
@@ -37,10 +37,19 @@ jobs:
             './**/*.md'
           fail: false
 
-      - name: Create Issue From File
+      - name: Report broken links
         if: steps.lychee.outputs.exit_code != 0 && github.event_name == 'schedule'
-        uses: peter-evans/create-issue-from-file@v6
-        with:
-          title: Link Checker Report
-          content-filepath: ./lychee/out.md
-          labels: report, automated issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          issue=$(gh issue list --state open --label report --search 'in:title "Link Checker Report"' --json number --jq '.[0].number')
+          if [ -n "$issue" ]; then
+            gh issue edit "$issue" --body-file ./lychee/out.md
+            gh issue comment "$issue" --body "Updated by the scheduled link check on $(date -u +%Y-%m-%d)."
+          else
+            gh issue create \
+              --title "Link Checker Report" \
+              --body-file ./lychee/out.md \
+              --label report \
+              --label "automated issue"
+          fi
