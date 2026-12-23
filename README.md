@@ -496,6 +496,7 @@ Enjoy.
 - [The Book of Shaders](https://thebookofshaders.com/) - Free, hands-on fragment shader book.
 - [The Nature of Code](https://natureofcode.com/) - Free book on vectors, forces, particles, and neural networks.
 - [Game Programming Patterns](https://gameprogrammingpatterns.com/) - Free online book on essential programming patterns for games.
+- [GameDevDex](https://gamedevdex.com/) - Free interactive visual glossary of game-development terms such as game feel, movement and combat mechanics, with live tunable demos, plus 28 game genre guides.
 
 ## Community
 
