@@ -445,6 +445,7 @@ Enjoy.
 - [LegendKeeper](https://www.legendkeeper.com/) - Lightweight collaborative worldbuilding wiki for small teams.
 - [Kanka](https://kanka.io/) - Self-hostable campaign and world wiki.
 - [PlayWeld](https://playweld.com/) - Free Apache-2.0 desktop workspace for game-project files, Markdown design notes and local search; Windows/Linux unsigned testing prerelease.
+- [SpriteSheetGen GIF to Sprite Sheet](https://spritesheetgen.com/gif-to-sprite-sheet/) - Free browser utility for 2D game designers to convert animated GIFs into uniform transparent PNG sprite sheets (and preview sheets via [sprite sheet to GIF](https://spritesheetgen.com/sprite-sheet-to-gif/)) for Godot, Unity, and Phaser.
 
 ## Game Architecture
 
