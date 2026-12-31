@@ -141,6 +141,7 @@ Enjoy.
 ### Game Feel
 
 - [Game Feel: A Game Designer's Guide to Virtual Sensation](http://www.game-feel.com/) - Steve Swink's definitive text on game feel.
+- [Fix Your Game](https://aigamevault.com/fix) - Free visual glossary of 47 game feel, camera and animation terms, with moving before and after examples.
 
 ### Accessibility
 
