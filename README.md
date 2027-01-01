@@ -479,6 +479,7 @@ Enjoy.
 
 - [Machinations](https://machinations.io/) - Visual design tool for game systems and balancing.
 - [Loopy](https://ncase.me/loopy/) - Draw feedback-loop and system simulations in the browser.
+- [UI UX Pro Max (AI Kit Edition)](https://github.com/AIKitLLC/ui-ux-pro-max-skill) - Searchable game design guidance for AI agents covering economies, player psychology, progression, and game feel; a fork of UI UX Pro Max.
 
 ### Level Design Tools
 
