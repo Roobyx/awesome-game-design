@@ -453,6 +453,7 @@ Enjoy.
 ### Game AI
 
 - [Game AI Pro](https://www.gameaipro.com/) - Free professional chapters on behavior, pathfinding, and scheduling.
+- [Traffic simulation in Rust: signals and car following](https://space3d.dev/blog/traffic-simulation-in-space3d/) - How cars in Space3d follow traffic, queue at lights, and negotiate junctions.
 
 ### Architecture Books and Courses
 
